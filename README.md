@@ -1,8 +1,8 @@
-# Cognitive Workbench WB — AI-governance testbed
+# vibe-test
 
-> A deliberately-imperfect sample app, used to exercise the CogniDev Workbench **ai-governance** playbook (god-files, over-commenting, duplication, template-CSS, structure drift).
+> Deliberately-sloppy sample app for testing the CogniDev **ai-governance** playbook (god-files, over-commenting, duplication, template-CSS, structure drift).
 
-**Attribution:** vendored from [NiceDash/Vibe](https://github.com/NiceDash/Vibe) under the MIT License (see `LICENSE`). Not original work — kept intact as a real-world slop sample.
+Vendored from [NiceDash/Vibe](https://github.com/NiceDash/Vibe) under the MIT License (see `LICENSE`).
 
 ---
 
