@@ -1,0 +1,705 @@
+{
+  "summary": {
+    "workspace": "/private/tmp/claude-501/-Users-rajasekharkarawalla-dev-2026-cognidev--cw-worktrees-playbooks-cleanup/b92a6700-4de7-4087-8928-940efcd2505f/scratchpad/govtest/nicedash-vibe",
+    "files_scanned": 120,
+    "total_findings": 66,
+    "by_severity": {
+      "medium": 13,
+      "low": 53
+    },
+    "by_category": {
+      "bloat": 1,
+      "duplication": 11,
+      "over-comment": 50,
+      "off-house-style": 4
+    },
+    "by_source": {
+      "ai-slop-scan": 66
+    },
+    "families_enabled": [
+      "bloat",
+      "chat-artifact",
+      "duplication",
+      "fake-data",
+      "generic-name",
+      "off-house-style",
+      "over-comment",
+      "placeholder",
+      "risky-code",
+      "secret",
+      "structure-drift",
+      "template-css",
+      "undeclared-dep"
+    ],
+    "si_grounded": false,
+    "reachable_finding_count": 0,
+    "llm_used": false,
+    "registry_checked": false,
+    "tools_ran": {
+      "ai-slop-scan": "ran"
+    },
+    "tools_skipped": {}
+  },
+  "findings": [
+    {
+      "category": "bloat",
+      "severity": "medium",
+      "method": "metric",
+      "source": "ai-slop-scan",
+      "file": "src/views/elements/Typography.js",
+      "line": 1,
+      "snippet": "350 lines",
+      "note": "large file: 350 lines (over 300) \u2014 a decomposition smell"
+    },
+    {
+      "category": "duplication",
+      "severity": "medium",
+      "method": "token-hash",
+      "source": "ai-slop-scan",
+      "file": "src/views/pages/Analytics.js",
+      "line": 25,
+      "snippet": "6-line block repeated 2\u00d7",
+      "note": "copy-paste: identical 6-line block also at src/views/pages/widgets/AnalyticsWidget.js:8 \u2014 extract a shared helper"
+    },
+    {
+      "category": "duplication",
+      "severity": "medium",
+      "method": "token-hash",
+      "source": "ai-slop-scan",
+      "file": "src/views/pages/Analytics.js",
+      "line": 26,
+      "snippet": "6-line block repeated 2\u00d7",
+      "note": "copy-paste: identical 6-line block also at src/views/pages/widgets/AnalyticsWidget.js:9 \u2014 extract a shared helper"
+    },
+    {
+      "category": "duplication",
+      "severity": "medium",
+      "method": "token-hash",
+      "source": "ai-slop-scan",
+      "file": "src/views/pages/Analytics.js",
+      "line": 27,
+      "snippet": "6-line block repeated 2\u00d7",
+      "note": "copy-paste: identical 6-line block also at src/views/pages/widgets/AnalyticsWidget.js:10 \u2014 extract a shared helper"
+    },
+    {
+      "category": "duplication",
+      "severity": "medium",
+      "method": "token-hash",
+      "source": "ai-slop-scan",
+      "file": "src/views/pages/Analytics.js",
+      "line": 28,
+      "snippet": "6-line block repeated 2\u00d7",
+      "note": "copy-paste: identical 6-line block also at src/views/pages/widgets/AnalyticsWidget.js:11 \u2014 extract a shared helper"
+    },
+    {
+      "category": "duplication",
+      "severity": "medium",
+      "method": "token-hash",
+      "source": "ai-slop-scan",
+      "file": "src/views/pages/Analytics.js",
+      "line": 29,
+      "snippet": "6-line block repeated 2\u00d7",
+      "note": "copy-paste: identical 6-line block also at src/views/pages/widgets/AnalyticsWidget.js:12 \u2014 extract a shared helper"
+    },
+    {
+      "category": "duplication",
+      "severity": "medium",
+      "method": "token-hash",
+      "source": "ai-slop-scan",
+      "file": "src/views/pages/Analytics.js",
+      "line": 30,
+      "snippet": "6-line block repeated 2\u00d7",
+      "note": "copy-paste: identical 6-line block also at src/views/pages/widgets/AnalyticsWidget.js:13 \u2014 extract a shared helper"
+    },
+    {
+      "category": "duplication",
+      "severity": "medium",
+      "method": "token-hash",
+      "source": "ai-slop-scan",
+      "file": "src/views/pages/Analytics.js",
+      "line": 31,
+      "snippet": "6-line block repeated 2\u00d7",
+      "note": "copy-paste: identical 6-line block also at src/views/pages/widgets/AnalyticsWidget.js:14 \u2014 extract a shared helper"
+    },
+    {
+      "category": "duplication",
+      "severity": "medium",
+      "method": "token-hash",
+      "source": "ai-slop-scan",
+      "file": "src/views/pages/Analytics.js",
+      "line": 32,
+      "snippet": "6-line block repeated 2\u00d7",
+      "note": "copy-paste: identical 6-line block also at src/views/pages/widgets/AnalyticsWidget.js:15 \u2014 extract a shared helper"
+    },
+    {
+      "category": "duplication",
+      "severity": "medium",
+      "method": "token-hash",
+      "source": "ai-slop-scan",
+      "file": "src/views/pages/Analytics.js",
+      "line": 33,
+      "snippet": "6-line block repeated 2\u00d7",
+      "note": "copy-paste: identical 6-line block also at src/views/pages/widgets/AnalyticsWidget.js:16 \u2014 extract a shared helper"
+    },
+    {
+      "category": "duplication",
+      "severity": "medium",
+      "method": "token-hash",
+      "source": "ai-slop-scan",
+      "file": "src/views/pages/Analytics.js",
+      "line": 34,
+      "snippet": "6-line block repeated 2\u00d7",
+      "note": "copy-paste: identical 6-line block also at src/views/pages/widgets/AnalyticsWidget.js:17 \u2014 extract a shared helper"
+    },
+    {
+      "category": "duplication",
+      "severity": "medium",
+      "method": "token-hash",
+      "source": "ai-slop-scan",
+      "file": "src/views/pages/Analytics.js",
+      "line": 35,
+      "snippet": "6-line block repeated 2\u00d7",
+      "note": "copy-paste: identical 6-line block also at src/views/pages/widgets/AnalyticsWidget.js:18 \u2014 extract a shared helper"
+    },
+    {
+      "category": "over-comment",
+      "severity": "medium",
+      "method": "metric",
+      "source": "ai-slop-scan",
+      "file": "src/registerServiceWorker.js",
+      "line": 1,
+      "snippet": "28 comment / 79 code lines",
+      "note": "comment density 35% \u2014 over-commented; AI tends to narrate every line (comments should say WHY, not WHAT)"
+    },
+    {
+      "category": "off-house-style",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/registerServiceWorker.js",
+      "line": 42,
+      "snippet": "console.log(",
+      "note": "leftover debug print \u2014 remove before merge"
+    },
+    {
+      "category": "off-house-style",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/registerServiceWorker.js",
+      "line": 68,
+      "snippet": "console.log('New content is available; please refresh.');",
+      "note": "leftover debug print \u2014 remove before merge"
+    },
+    {
+      "category": "off-house-style",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/registerServiceWorker.js",
+      "line": 73,
+      "snippet": "console.log('Content is cached for offline use.');",
+      "note": "leftover debug print \u2014 remove before merge"
+    },
+    {
+      "category": "off-house-style",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/registerServiceWorker.js",
+      "line": 105,
+      "snippet": "console.log(",
+      "note": "leftover debug print \u2014 remove before merge"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/alerts.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/alerts.scss",
+      "line": 90,
+      "snippet": "//page alert",
+      "note": "comment merely restates the next line of code"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/avatars.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/breadcrumbs.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/buttons.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/cards.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/chat.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/checkbox.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/checkbox.scss",
+      "line": 109,
+      "snippet": "//input addon",
+      "note": "comment merely restates the next line of code"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/code.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/colors.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/footer.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/forms.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/global.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/headerNav.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/headerNav.scss",
+      "line": 114,
+      "snippet": "//fixed top nav",
+      "note": "comment merely restates the next line of code"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/images.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/index.scss",
+      "line": 42,
+      "snippet": "//page",
+      "note": "comment merely restates the next line of code"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/labels.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/lists.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/loaders.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/login.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/modals.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/nav.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/notify.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/page-notification.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/page.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/pagination.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/progressbars.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/sidepanel.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/slide-panel.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/sliders.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/subnav.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/switches.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/tables.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/tabs.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/timeline.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/typography.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/utilities.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/utilities/backgrounds.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/utilities/border-radius.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/utilities/borders.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/utilities/cursors.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/utilities/display.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/utilities/images.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/utilities/spacers.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/utilities/text-colors.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/utilities/typography.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    },
+    {
+      "category": "over-comment",
+      "severity": "low",
+      "method": "regex",
+      "source": "ai-slop-scan",
+      "file": "src/vibe/scss/components/utilities/widths.scss",
+      "line": 2,
+      "snippet": "----------------------------- */",
+      "note": "banner / section-divider comment (decorative structure, not information)"
+    }
+  ]
+}
